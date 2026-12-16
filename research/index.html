@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Front Door Research</title>
-<meta name="description" content="What Front Door has found so far: the OLOS participant data, schema, roles and background notes, grouped by folder in the pod's repo.">
+<meta name="description" content="What Front Door has found so far: the OLOS participant data, schema, roles, architecture and background notes, grouped by folder in the pod's repo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,SHRP@300..800,0..100&display=swap" rel="stylesheet">
@@ -94,8 +94,21 @@ footer p { color:inherit; margin:0 0 8px; }
     <h2>OLOS roles</h2>
     <p class="folder">research/olos-roles/</p>
     <ul>
+      <li><a href="/research/olos-roles/ul-login/">Signing in to Greater Washington OLOS, and what roles, pods and projects change</a> <span class="kind">Sequence diagram</span><span class="meta">The sign-in as it works today, step by step: Google sign-in, invite links, the ban check and the participant lookup, and how roles, pods and projects come into play along the way. Made with Archify. Dec 16.</span></li>
+      <li><a href="/research/olos-roles/poderator-capabilities/">What a Poderator can do in OLOS</a> <span class="kind">Diagram</span><span class="meta">A Poderator's capabilities, grouped by area. Each applies only to the pods the person is assigned to; admins can do all of it for every pod. Read from the c04-olos code, not the live database. Made with Archify. Dec 16.</span></li>
+      <li><a href="/research/olos-roles/OLOS%20member%20dashboard%20four%20examples%20-%20Poderator/">Member dashboard: Poderator</a> <span class="kind">Interactive mock-up</span><span class="meta">The member home page with made-up data. Use the View as menu to switch between the Upskiller and Poderator views. Dec 16.</span></li>
       <li><a href="/research/olos-roles/olos-roles/">OLOS roles and where they are enforced</a> <span class="kind">Diagram</span><span class="meta">The stored roles, flags and member intents, where each is kept, how it's checked, and who can grant it. Nov 13.</span></li>
       <li><a href="/research/read/?doc=olos-roles/mentor-role-check-2026-12-07.md">Mentor role check</a> <span class="kind">Write-up</span><span class="meta">Where "mentor" shows up in OLOS and how it's used: interest is collected in three places, but the role, the Mentor Agreement and a mentor flow are unbuilt, pending open decision D3. Open questions for January. Dec 7.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>OLOS architecture</h2>
+    <p class="folder">research/olos-architecture/</p>
+    <p class="quiet">How the Greater Washington OLOS fork is put together, and which of its tables are in use.</p>
+    <ul>
+      <li><a href="/research/olos-architecture/OLOS%20table%20health%20map/">OLOS table health map</a> <span class="kind">Interactive page</span><span class="meta">70 of the 80 OLOS tables are in use, and 47 of those have fields worth a look. Each table's state comes from the table and column usage report. It reads the code, not the data. Dec 12.</span></li>
+      <li><a href="/research/olos-architecture/olos-repo.analysis/">How Greater Washington's OLOS works</a> <span class="kind">Diagram</span><span class="meta">The regional fork's architecture, from visitors and members through the auth gate and the regional site to National OLOS, with an architecture diagnosis. Made with Archify. Dec 10.</span></li>
     </ul>
   </section>
 
